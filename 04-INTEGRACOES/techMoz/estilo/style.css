@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif
+}
+:root{
+    --azul-escuro: #00264B;
+    --verde-escuro: #12A84A;
+    --texto-claro: #10182D;
+    --azul-profundo: #00264B;
+    --verde-claro: #62D94c;
+    --branco: #FFF;
+}
+header{
+    background-color: #002D56;
+    padding: 20px;
+    max-height: 150px;
+    color: white;
+}
+header strong{
+    color: var(--verde-claro)
+}
+nav{
+    background-color: var(--texto-claro);
+    border-top: 1px;
+    border-color: var(--verde-claro);
+    padding: 10px;
+
+}
+nav > a {
+    margin: 15px;
+    color: var(--branco);
+    text-decoration: none;
+    padding: 7px;
+    border-radius: 6px;
+    transition-duration: 0.5s;
+}
+nav > a:hover{
+    background-color: rgb(57, 131, 57);
+}
+main{
+    max-width: 800px;
+    margin: auto;
+}
+article > img{
+    border-radius: 15px;
+    width: 100%;
+}
+article > h1{
+    margin: 10px;
+}
+article > p{
+    margin: 10px;
+}
+article div{
+    display: inline-block;
+    background-color: var(--branco);
+    border-radius: 10px;
+    width: 180px;
+    padding: 10px;;
+
+}
+article > section > h2{
+    margin: 10px;
+}                                    
+
+article > section > div{
+    margin-left: 30px;
+}
+article > section > div > a{
+    text-decoration: none;
+    background-color: rgb(22, 112, 22);
+    padding: 7px;
+    color: white;
+    border-radius: 15px;
+}
+article > section > p{
+    background-color: #a5ff9569;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 15px;
+}
+aside  h3{
+        margin: -10px -10px 0 -10px;
+        padding: 10px;
+        background-color: #12A84A;
+        color: white;
+        border-radius: 10px 10px 0px 0px;
+        margin-bottom: 10px;
+    }
+
+    #divCuriosidades{
+        background-color: rgb(241, 244, 246);
+         padding: 10px;
+    }
+    #curiosidades {
+        list-style-position: inside;
+        list-style-type: "✓";
+    }
+    aside li{
+        margin-top: 20px;
+    }
+    #links{
+        background-color: #002D56;
+        margin: 20px 0px 20px 0px;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    #links > p{
+        font-weight: bold;
+        text-align: center;
+    }
+    #links  a{
+        color: white;
+        text-decoration: none;
+}
+#links a:hover{
+    text-decoration: underline;
+}

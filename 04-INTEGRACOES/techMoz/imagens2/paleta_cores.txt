@@ -1,0 +1,39 @@
+Paleta aproximada extraída da captura de ecrã TechMoz
+(Os valores são representativos; confirme/ajuste no CSS conforme o elemento.)
+
+#FEFEFE  (frequência relativa: 13170)
+#002D56  (frequência relativa: 8029)
+#00264B  (frequência relativa: 7581)
+#F3F7F8  (frequência relativa: 7344)
+#D5E1D8  (frequência relativa: 6395)
+#776B74  (frequência relativa: 5866)
+#FFFFFF  (frequência relativa: 5814)
+#AD9AA3  (frequência relativa: 5076)
+#7E90A5  (frequência relativa: 4732)
+#27222E  (frequência relativa: 4391)
+#21848F  (frequência relativa: 3734)
+#1B4968  (frequência relativa: 3733)
+#18686A  (frequência relativa: 3142)
+#022545  (frequência relativa: 2961)
+#FEFEFD  (frequência relativa: 2934)
+#001F40  (frequência relativa: 2914)
+#83C3A1  (frequência relativa: 2695)
+#F7F9FB  (frequência relativa: 2167)
+#EFE8E6  (frequência relativa: 1786)
+#FDFEFE  (frequência relativa: 1474)
+#FFFEFE  (frequência relativa: 1187)
+#FEFEFF  (frequência relativa: 364)
+#FEFFFF  (frequência relativa: 301)
+#FEF5E6  (frequência relativa: 79)
+
+Sugestão de variáveis CSS para começar:
+:root {
+  --azul-escuro: #062B4F;
+  --azul-profundo: #00345B;
+  --verde: #12A84A;
+  --verde-claro: #62D94C;
+  --texto: #10182D;
+  --fundo: #FFFFFF;
+  --verde-suave: #DDF5DF;
+  --cinza-borda: #CBD5E1;
+}
