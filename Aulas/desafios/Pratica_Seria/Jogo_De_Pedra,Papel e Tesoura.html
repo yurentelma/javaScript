@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo de Pedra , Papel e Tesoura</title>
+  <style>
+    body {
+      background-color: #C66F6F;
+      text-align: center;
+    }
+
+    p {
+      margin: 50px;
+      color: green;
+      font-size: 20px;
+    }
+
+    input {
+      background-color: #564949;
+    }
+
+    button {
+      background-color: red;
+      border: none;
+      border-radius: 8px;
+      margin: 19px;
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    button:hover {
+      background-color: green;
+    }
+
+    div {
+      box-shadow: 3px 2px 4px #455A42;
+    }
+    </style>
+    </head>
+    <body>
+      <div id="estilo"><p>Bem vindo ao jogo de Pedra,
+    Papel e Tesoura ! !</p><label for="jogada">Escolha Pedra papel ou Tesoura?</label><br><input id="jogada" list="jogadas"><br><datalist id="jogadas">
+    <option value="Pedra"></option><option value="Papel"></option><option value="Tesoura"></option></datalist>
+    <button onclick="jogar()">Jogar</button>
+    <p id="resposta"></p>
+    </div>
+    <script>
+function indice(min, max) {
+      return Math.floor(Math.random() * (max - min + 1))+min;
+    }
+    function jogar() {
+      let jogada = document.getElementById("jogada").value;
+      let resposta = document.getElementById("resposta");
+      let jogadas=["Pedra",
+      "Papel",
+      "Tesoura"];
+      let i = indice(0, 2);
+      let jogadaDoCompt = jogadas[i];
+
+      if(jogadaDoCompt==jogada) {
+        resposta.textContent="É um empate o computador também escolheu "+jogadaDoCompt;
+        resposta.style.color = "green";
+      }
+
+      else if(jogadaDoCompt=="Pedra" && jogada=="Papel" || jogadaDoCompt=="Papel" && jogada=="Tesoura" || jogadaDoCompt=="Tesoura" && jogada=="Pedra") {
+        resposta.textContent = "Parabéns você ganhou o computador escolheu " + jogadaDoCompt;
+        resposta.style.color = "green";
+      }
+
+      else {
+        resposta.textContent="Você perdeu o computador escolheu " + jogadaDoCompt;
+        resposta.style.color="red";
+      }
+    }
+    </script>
+    </body>
+    </html>

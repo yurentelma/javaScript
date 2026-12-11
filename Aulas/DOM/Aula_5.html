@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body{
+        font-family: Arial;
+     }
+     input{
+        width: 70px;
+        border-radius: 5px;
+     }
+    
+     #resultado{
+    margin-top: 20px; 
+    font-size: 15pt;
+}
+    </style>
+</head>
+<body>
+  <h1>Somando numeros</h1>
+  <input type="number" name="numero1" id="numero1"> +
+  <input type="number" name="numero2" id="numero2">
+  <input type="button" value="calcular" id="btn">
+  <div id="resultado">Resultado:</div>
+    <script>
+        /* Tema : DOM js 
+
+        DOM - Document Object Model 
+        formas de acessar elementos:
+        
+        por nome da tag
+        id
+        name 
+        class
+        querySelector
+        */
+
+        /* Eventos - São ações que o programa detecta no codigo.
+         eles podem ser um clique no teclado , movimento ou toque no mouse , etc
+        */
+      
+       let btn = document.getElementById("btn")
+       btn.addEventListener("click",somar)
+       function somar(){
+        let numero1 = Number(document.getElementById("numero1").value)
+        let numero2 = Number(document.getElementById("numero2").value)
+        let resultado = document.getElementById("resultado")
+        let res = numero1 + numero2
+        resultado.textContent = `O resultado da soma de ${numero1} e ${numero2} é ${res}`
+       }
+    </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora basica</title>
+  <style>
+  body{
+    text-align:center;
+    background-color: yellowgreen;
+  }
+  h2{
+    margin-bottom:45%;
+    text-shadow: 3px 4px 8px black;
+  }
+    label{
+      font-weight:bold;
+    }
+    input{
+      background-color: dimgrey;
+    }
+    button{
+      margin:7px;
+      padding:6px;
+      background-color: lawngreen;
+      border:none;
+      border-radius:5px;
+    }
+    button:hover{
+      background-color: lawngreen;
+    }
+    div{
+      box-shadow: 3px 4px 9px black;
+    }
+  </style>
+</head>
+<body>
+  <h2>Bem vindo a calculadora!!</h2>
+<div>
+<label for="num1">Digite o primeiro número:</label><br>
+<input id="num1" type="number"><br>
+<label for="num2">Digite o segundo número:</label><br>
+<input id="num2" type="number"><br>
+<button onclick="soma()">Somar</button>
+<button onclick="subtrair()">Subtrair </button>
+<button onclick="multiplicar()">Multiplicar</button>
+<button onclick="dividir()">Dividir</button>
+<p id="resultado"><i><b>Resultado:</b></b></i>---</p>
+</div>
+<script>
+let res = 0;
+ function soma(){
+  let num1 =  parseFloat(document.getElementById("num1").value);
+  let num2 =  parseFloat(document.getElementById("num2").value);
+   let resultado = document.getElementById("resultado");
+   res = num1 + num2;
+   resultado.style.fontWeight = "bold";
+   resultado.style.fontStyle = "italic";
+   resultado.textContent = `Resultado:${res}`
+ }
+ function subtrair(){
+  let num1 =  parseFloat(document.getElementById("num1").value);
+  let num2 =  parseFloat(document.getElementById("num2").value);
+   let resultado = document.getElementById("resultado");
+    res = num1 - num2;
+   resultado.style.fontWeight = "bold";
+   resultado.style.fontStyle = "italic";
+   resultado.textContent = `Resultado:${res}`
+ }
+ function multiplicar(){
+  let num1 =  parseFloat(document.getElementById("num1").value);
+  let num2 =  parseFloat(document.getElementById("num2").value);
+   let resultado = document.getElementById("resultado");
+   res = num1 * num2;
+   resultado.style.fontWeight = "bold";
+   resultado.style.fontStyle = "italic";
+   resultado.textContent = `Resultado:${res}`
+ }
+ function dividir(){
+  let num1 =  parseFloat(document.getElementById("num1").value);
+  let num2 =  parseFloat(document.getElementById("num2").value);
+   let resultado = document.getElementById("resultado");
+   res = num1 / num2;
+   resultado.style.fontWeight = "bold";
+   resultado.style.fontStyle = "italic";
+   resultado.textContent = `Resultado:${res}`
+ }
+</script>
+</body>
+
+</html>

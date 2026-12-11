@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sistema de verificação de nacionalidade</h1>
+    Digite o seu pais<input type="text" id="pais">
+    <input type="button" id="btn" value="verificar">
+    <div id="resultado"></div>
+    <script>
+         let btn = document.getElementById("btn")
+         btn.addEventListener(`click`,verificar)
+        function verificar (){
+            let pais = document.getElementById(`pais`).value
+            let resultado = document.getElementById("resultado")
+            if(pais == "Moçambique"){
+                resultado.innerHTML = `Voce é <strog>Moçambicano</strog>`
+            }else{
+                resultado.innerHTML = `Voce é <strog>Estrangeiro</strog>`
+            }
+        }
+        
+    </script>
+</body>
+</html>

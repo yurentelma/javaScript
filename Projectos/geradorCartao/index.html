@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de cartão de perfil dinamico</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background-color: rgb(73, 213, 215);
+           
+        }
+    #pagina-principal{
+        width: 500px;
+         margin: auto;
+
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gerador de cartão de perfil dinamico</h1>
+    </header>
+    <section>
+        <div id="pagina-principal">
+            <form action="">
+                Nome: <input type="text" name="nome" id="nome">
+                Profissão: <input type="text" name="profissao" id="profissao"><br>
+                Foto: <input type="file" name="foto" id="foto">
+                Cor:<input type="color" name="cor" id="cor"> <br>
+                <input type="button" value="Enviar" id="btn">
+            </form>
+        </div>
+        <div id="resultado">
+            <p>Preencha com os seus dados para ver o resultado.</p>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>

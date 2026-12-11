@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    body{
+      background-color:lightblue;
+      text-align: center;
+      margin:100px;
+    }
+    input {
+      background-color:gray;
+      width:75px;
+    }
+    button{
+      margin:15px;
+      padding:4px;
+      background-color:#00FF69;
+      border:none;
+      border-radius: 3px;
+    }
+    button:hover{
+      background-color:#00FF69;
+    }
+    p{
+      font-size: 15px;
+      font-family:tahoma;
+    }
+    label{
+      font-size:13px;
+    }
+    div{
+      
+    }
+  </style>
+</head>
+<body>
+  <div>
+  <p>Bem vindo ao jogo de adinhação!!</p>
+<label for="numAdivinhado">Digite seu palpite de 0 a 100:</label><br>
+<input id="numAdivinhado" type="number"><br>
+<button onclick="adivinhar()">Certo</button><br>
+<p id="resultado"></p>
+</div>
+<script>
+function numGerado(min, max) {
+      return Math.floor(Math.random() * (max - min + 1))+min;
+    }
+   let numeroGerado = numGerado(1,100);
+   let tentativas = 0;
+    function adivinhar() {
+     tentativas++;
+      let numAdivinhado = parseInt(document.getElementById("numAdivinhado").value);
+      let resultado = document.getElementById("resultado");
+      if(numeroGerado == numAdivinhado){
+        resultado.style.color = "green";
+        resultado.textContent = `Parabens você ganhou!! com ${tentativas}`
+      }else if(numeroGerado < numAdivinhado){
+        resultado.style.color = "red";
+        resultado.textContent = "Muito alto tente novamente!!";
+      }
+      else{
+        resultado.style.color = "red";
+        resultado.textContent = "Muito baixo tente novamente!!";
+      }
+      }
+</script>
+</body>
+
+</html>

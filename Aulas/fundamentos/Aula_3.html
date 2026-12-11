@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /* Tema : Manipulação de dados */
+
+        /* Manipular dados pode signicar pegar um valor digitado pelo usuario e trabalhar sobre ele. */
+
+        /* Conversão de tipos:
+        String para numero - parseInt(n) ou Number(n)
+        Numero para String - toString(n) ou String(n)
+*/
+      //  var nome = prompt("Qual é o seu nome:")
+      //  alert("O seu nome é " + nome)
+      var n1 = parseInt(prompt("Digite um numero:"))
+      var n2 = parseInt(prompt("Digite outro numero:"))
+      var soma = n1 + n2
+      alert("A soma dos numeros é " + soma)
+
+      /* Formatação de Strings :
+       Tampletes literais usa-se a crase (``)
+       s.length - retorna o tamanho da string
+       s.toLowerCase() - retorna tudo em minusculas
+       s.toUpperCase() - retorna tuso em maisculas
+       
+       formatação de numeros
+       n.toFixed(2) - coloca as casas decimais para um numero fixo.
+       */ 
+      var nome = "Yuren"
+      alert(`O meu nome é ${nome}`)
+    </script>
+</body>
+</html>

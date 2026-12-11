@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(83, 83, 218);
+    font: normal 15pt Arial;
+}
+header{
+    color: white;
+    text-align: center;
+}
+section{
+    background-color: white;
+    width: 500px;
+    box-shadow: 3px 3px 8px rgb(24, 19, 19);
+    border-radius: 8px;
+    margin: auto;
+    padding: 20px;
+}
+footer{
+    font: italic 12pt Arial;
+    color: white;
+    position: fixed;
+    bottom: 0;
+}
+input{
+    margin: 10px;
+}
